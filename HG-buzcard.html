@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giang Nguyen - Business Card</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 35px;
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #2563eb, #3b82f6, #60a5fa);
+            height: 140px;
+            position: relative;
+        }
+
+        .avatar-container {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #ffffff;
+            position: absolute;
+            bottom: -75px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+            background-color: #e5e7eb;
+        }
+
+        .avatar {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        .card-body {
+            margin-top: 85px;
+            padding: 0 28px;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+
+        .title {
+            font-size: 14px;
+            color: #64748b;
+            font-weight: 500;
+            line-height: 1.5;
+            margin-bottom: 28px;
+        }
+
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 15px;
+            color: #334155;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .icon-box {
+            width: 42px;
+            height: 42px;
+            background-color: #eff6ff;
+            color: #2563eb;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .contact-item a {
+            color: #334155;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-item a:hover {
+            color: #2563eb;
+        }
+
+        .inline-icon {
+            color: #2563eb;
+            font-size: 16px;
+            margin: 0 2px;
+            vertical-align: middle;
+        }
+
+        .btn-linkedin {
+            display: inline-block;
+            width: 100%;
+            padding: 14px 24px;
+            background-color: #3b82f6;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+            transition: all 0.2s ease;
+        }
+
+        .btn-linkedin:hover {
+            background-color: #2563eb;
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.5);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="avatar-container">
+                <!-- Đổi tên file ảnh đại diện tại đây nếu cần -->
+                <img src="f3b340db6cbce2e2bbad.jpg" alt="Giang Nguyen" class="avatar">
+            </div>
+        </div>
+        
+        <div class="card-body">
+            <h1>Giang Nguyen</h1>
+            <p class="title">Senior Consultant | Market Research & Business Intelligence | Healthcare</p>
+            
+            <div class="contact-list">
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fas fa-location-dot"></i></div>
+                    <span>HCMC</span>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fas fa-phone"></i></div>
+                    <span>HP / <i class="fab fa-whatsapp inline-icon"></i> WhatsApp: <a href="tel:+84902502808">+84 902 502 808</a></span>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                    <a href="mailto:hagiangst@gmail.com">hagiangst@gmail.com</a>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
+                    <a href="https://www.linkedin.com/in/giang-nguyen-2003/" target="_blank">/in/giang-nguyen-2003</a>
+                </div>
+            </div>
+
+            <a href="https://www.linkedin.com/in/giang-nguyen-2003/" target="_blank" class="btn-linkedin">Kết nối LinkedIn</a>
+        </div>
+    </div>
+
+</body>
+</html>
